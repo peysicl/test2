@@ -68,7 +68,7 @@ void main()
 	//ㄱㄴㄷㄹ
 	//--------------------------------------------
 	// 반복문 : for => 실행 순서 : a b d -> c b d -> c b d -> c b d ...., 몇 번 반복하느냐
-	// a : 초기값, b : 조건식, c : 증감
+	// a : 초기값, b : 조건식, c : 증감, d : 실행
 	// for(a;b;c)
 	// {
 	//		d;
@@ -278,9 +278,48 @@ void main()
 			printf("*");
 		}printf("\n");
 	}
+	printf("\n");
+	//------------------------------
+	//배열
+	//char a = 2;
+	//char a1 = 3;
+	//char a2 = 4;
+	//char a3 = 5;
+	char a_array[3] = { 1,2,3 };
+	//배열 char a[3] 에 대한 변수명 : a[0], a[1], a[2]
+
+	printf("a[0]=%d, a[1]=%d, a[2]=%d", a_array[0], a_array[1], a_array[2]);
 
 	printf("\n");
-	
+
+	a_array[1] = 5;
+
+	printf("a[0]=%d, a[1]=%d, a[2]=%d\n", a_array[0], a_array[1], a_array[2]);
+	for (int i = 0;i < 3;i++)
+	{
+		printf("a_array[%d]=%d\n", i, a_array[i]);
+	}
+
+	//-----------------------------------------------------------------
+	//2차원 배열
+	// 1 2 3
+	// 4 5 6
+	// 7 8 9
+	char a_arr_2[3][3] = { {1, 2, 3}, {4, 5, 6}, {7, 8, 9} };
+
+	printf("\n");
+	for (int j = 0;j < 3;j++)
+	{
+		for (int i = 0;i < 3;i++)
+		{
+			printf("%d ", a_arr_2[j][i]);
+		}
+		printf("\n");
+	}
+
+
+
+
 
 	while (1);
 
